@@ -50,7 +50,7 @@ h1{font-size:clamp(34px,4.6vw,56px);letter-spacing:-.035em;font-weight:700}
   <div class="row">
     <div class="say">
       <h1>We make games for Android and PC</h1>
-      <p>DenAppBuilding is a one-person studio. The Last Lantern, a gothic platformer, is coming soon to Google Play, with a PC version in development. Hearthwild, a cozy farming game, and Lantern Keeper, a firefly puzzle, are in the works.</p>
+      <p>DenAppBuilding is a one-person studio. The Last Lantern, a gothic platformer, is coming soon to Google Play, and its free PC demo is out now. Hearthwild, a cozy farming game, and Lantern Keeper, a firefly puzzle, are in the works.</p>
       <div class="go"><a class="btn a" href="#the-last-lantern">See The Last Lantern</a><a class="btn b" href="#hearthwild">Peek at Hearthwild</a></div>
     </div>
     <svg class="house" viewBox="10 8 180 180" role="group" aria-label="The DenAppBuilding house. The castle from The Last Lantern shows through its window, the Hearthwild farm through its door.">
@@ -145,7 +145,7 @@ h1{font-size:clamp(34px,4.6vw,56px);letter-spacing:-.035em;font-weight:700}
 <style>
 .pc{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:28px clamp(28px,6vw,88px);align-items:center;margin-inline:calc(var(--gut)*-1);padding:clamp(36px,5vw,68px) var(--gut);background:#1a0f30}
 .pc h3{font-size:clamp(26px,3.2vw,38px);color:#fff;margin-bottom:14px}
-.pc p{color:#d9cfee;max-width:56ch}.pc p+p{margin-top:12px}.pc p b{color:#fff}
+.pc p{color:#d9cfee;max-width:56ch}.pc p+p{margin-top:12px}.pc p b{color:#fff}.pc .btn{margin-top:20px;background:#a67cff;color:#12081f}.pc .btn:hover{background:#bd9bff}
 .keys{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 24px}
 .keys div{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
 .keys kbd{display:grid;place-items:center;min-width:48px;height:48px;padding:0 12px;border-radius:8px;background:#ece4fb;color:#1a0f30;font:700 19px/1 Lexend,system-ui,sans-serif;box-shadow:0 5px 0 #8a6fd0}
@@ -153,9 +153,10 @@ h1{font-size:clamp(34px,4.6vw,56px);letter-spacing:-.035em;font-weight:700}
 @media(max-width:700px){.pc{grid-template-columns:minmax(0,1fr)}}
 </style>
   <div class="pc" id="pc">
-    <div><h3>Also coming to PC</h3>
-      <p>A version for Windows and Linux is in development. It tells a longer story, with new places to explore and side stories along the way.</p>
-      <p><b>No ads, and playable offline.</b> It is being built for keyboard and controller.</p></div>
+    <div><h3>Play the free PC demo</h3>
+      <p>The first four levels are ready for Windows and Linux. The full PC version is in development and tells a longer story, with new places to explore and side stories along the way.</p>
+      <p><b>No ads, and playable offline.</b> Use a keyboard or a controller.</p>
+      <a class="btn" href="https://denappbuilding.itch.io/the-last-lantern">Get the demo on itch.io</a></div>
     <div class="keys" role="group" aria-label="Keyboard controls">
       <div><kbd>←</kbd><kbd>→</kbd><span>Move</span></div><div><kbd>Z</kbd><span>Jump</span></div>
       <div><kbd>X</kbd><span>Sword</span></div><div><kbd>C</kbd><span>Lantern</span></div>
